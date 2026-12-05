@@ -143,3 +143,17 @@ a.card:hover h3{color:var(--tq-ink)}
 .fsmall{margin-top:28px;padding-top:20px;border-top:1px solid #1d4562;font-size:13px;color:#8fa6bc}
 @media(max-width:700px){.fgrid{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* Sharh va baho */
+.stars{display:inline-flex;gap:1px;font-size:16px;line-height:1;vertical-align:-2px}.stars i{font-style:normal;color:#d5cbb9}.stars i.on{color:#d99a1e}.stars i.half{background:linear-gradient(90deg,#d99a1e 50%,#d5cbb9 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rate{display:inline-flex;align-items:center;gap:6px;font-size:14px;flex-wrap:wrap}.rate b{color:var(--ink)}.side .rate b,.ghead .rate b{color:inherit}
+.ratelink{text-decoration:none;color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.revgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:900px){.revgrid{grid-template-columns:1fr}}
+.revsum{display:flex;align-items:center;gap:10px;margin:0 0 18px}.revsum b{font:400 44px Marcellus,Prata,serif;color:var(--navy)}.revsum .stars{font-size:22px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:12px}.rev .rh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.rev p{margin:8px 0 0}
+.revform{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}.revform h3{margin:0}
+.starpick{border:0;padding:0;margin:0;display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px}.starpick legend{font-weight:700;font-size:14px;margin-bottom:6px;width:100%}
+.starpick input{position:absolute;opacity:0;width:1px;height:1px}.starpick label{font-size:34px;color:#d5cbb9;cursor:pointer;line-height:1}
+.starpick input:checked~label,.starpick label:hover,.starpick label:hover~label{color:#d99a1e}.starpick input:focus-visible+label{outline:2px solid var(--navy);border-radius:6px}
+.card .rate{margin:2px 0 6px}
